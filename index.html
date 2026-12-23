@@ -635,6 +635,8 @@ html{background:#8fd6c8}.cover{background:#8fd6c8}.cover__d{color:#3d8f82;top:23
 /* 長標題避開關閉鈕；區塊說明避開時間線 */
 .modal__title{padding-left:30px;padding-right:30px}
 .area .area__sub{padding-left:22px}
+/* 清單分組小標：淡珊瑚底＋正紅字，跟清單內文分開 */
+.lgroup{background:#ffe2d9;color:#c42a47;border:0;border-left:4px solid #f0405a;border-radius:4px 10px 10px 4px;padding:7px 10px;margin:18px 0 4px;line-height:1.45;font-size:13px;letter-spacing:.2px}.lgroup__en{color:#d9663f}
 </style></head>
 <body data-view='home'><main class='app'>
 <section class='view home-view'>
@@ -656,8 +658,8 @@ html{background:#8fd6c8}.cover{background:#8fd6c8}.cover__d{color:#3d8f82;top:23
   <article id='dayContent'></article></div>
 </section>
 </main>
-<div class='modal' id='checkModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='checkModalTitle'>出發清單</h3><p class='modal__subtitle' >CHECKLIST · 待辦＋行李＋待買</p><div class='check-tabs'><button type='button' class='check-tab on' data-ct='todo'>出發前待辦 <span id='ctTodo'></span></button><button type='button' class='check-tab' data-ct='pack'>行李清單 <span id='ctPack'></span></button><button type='button' class='check-tab' data-ct='buy'>待買清單 <span id='ctBuy'></span></button></div><section id='todoSection'><h4 class='psh'><span>To-do</span><small>出發前待辦（可打勾）</small></h4><ul class='todo-list' id='todoList'><li><label><input type='checkbox' data-todo='strawberry'><span>12/24 上午打給赤坡草莓園，問果量和營業時間（0923-177-769）</span></label></li><li><label><input type='checkbox' data-todo='hotel'><span>確認台中林酒店、承億文旅的訂房和兒童床</span></label></li><li><label><input type='checkbox' data-todo='dinner26'><span>訂 12/26 週六晚餐：金元庭石頭火鍋（05-271-0139）</span></label></li><li><label><input type='checkbox' data-todo='market'><span>查 12/25 耶誕異國美食市集今年的日期和地點</span></label></li><li><label><input type='checkbox' data-todo='bk27'><span>12/26 晚上看「嘉義公園火雞肉飯」粉專，確認隔天有開</span></label></li><li><label><input type='checkbox' data-todo='car'><span>車子加油、檢查胎壓，兒童座椅裝好</span></label></li><li><label><input type='checkbox' data-todo='cash'><span>領現金（欣欣水泥、部分老屋咖啡只收現金）</span></label></li><li><label><input type='checkbox' data-todo='map'><span>Google 地圖下載大湖、番路離線地圖</span></label></li></ul></section><section id='packSection' hidden></section><section id='buySection' hidden><h4 class='psh'><span>Shopping</span><small>待買清單（可打勾）</small></h4><ul class='todo-list' id='buyList'></ul><p class='ph'>還沒有項目，想買什麼告訴我就加上去</p></section></div></div>
-<div class='modal' id='pretripModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='pretripModalTitle'>行前須知</h3><p class='modal__subtitle' >PRE-TRIP NOTES · 2026</p><section class='ptsec'><h4><span>Holiday</span><small>三天連假</small></h4><ul><li>12/25（五）行憲紀念日放假，12/25–12/27 連休三天</li><li>國道容易塞的時段：12/24 傍晚南下、12/25 上午南下、12/27 下午北上</li><li>人氣店假日都要排隊，也可能臨時調整營業時間，去之前看一下店家 IG</li></ul></section><section class='ptsec'><h4><span>Closed Days</span><small>這幾間要注意公休</small></h4><ul><li>啞煎蔥油餅：週六休，所以排在 D2 下午</li><li>阿焜早點：週六、週日休，D4 早餐改吃嘉義公園火雞肉飯（週日 06:00–13:30）</li><li>スピード Supiido：每天 14:00 關門，排在 D4 早上</li><li>島上西西：週三到週五休，D3 週六有開</li><li>桃城三禾：週四、週五休，D3 週六有開</li></ul></section><section class='ptsec'><h4><span>With Kids</span><small>帶四歲女兒</small></h4><ul><li>HERMIT & Co.：2 樓不接待 12 歲以下，1 樓是高腳椅</li><li>放電的地方：板陶窯、中央廣場遊樂場、欣欣水泥、嘉義公園</li><li>採草莓、DIY 都會弄髒手，濕紙巾和備用衣服放車上</li></ul></section><section class='ptsec'><h4><span>Weather</span><small>天氣穿搭</small></h4><ul><li>嘉義 12 月下旬白天舒服、早晚涼，洋蔥式穿法最方便</li><li>大湖、番路在山腳，日落後降溫快，外套放車上</li><li>天氣預報每天打開單日頁就會更新</li></ul></section><section class='ptsec'><h4><span>Itinerary</span><small>行程總表</small></h4><ul><li>D1 12/24 四　14:00 接小孩 → 大湖採草莓 → 18:30 十二月晚餐（已訂位）→ 住台中</li><li>D2 12/25 五　08:00 出發 → 板陶窯 → 大林 → 嘉義市老街巷 → 啞煎 → 林聰明 → 住嘉義</li><li>D3 12/26 六　番路 → 島上西西 → 嘉義公園 → 住嘉義</li><li>D4 12/27 日　火雞肉飯 → Supiido → 09:15 回台北</li></ul></section><section class='ptsec'><h4><span>Hotels</span><small>飯店地址與電話</small></h4><ul class='hotel-ja'><li><span class='hotel-ja__d'>D1</span><b class='hotel-ja__n'>台中林酒店 The Lin Hotel</b><span class='hotel-ja__a'>台中市西屯區朝富路 99 號 · 04-2255-5555</span></li><li><span class='hotel-ja__d'>D2–D3</span><b class='hotel-ja__n'>承億文旅 桃城茶樣子</b><span class='hotel-ja__a'>嘉義市東區忠孝路 516 號</span></li></ul></section></div></div>
+<div class='modal' id='checkModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='checkModalTitle'>出發清單</h3><p class='modal__subtitle' >CHECKLIST · 待辦＋行李＋待買</p><div class='check-tabs'><button type='button' class='check-tab on' data-ct='todo'>出發前待辦 <span id='ctTodo'></span></button><button type='button' class='check-tab' data-ct='pack'>行李清單 <span id='ctPack'></span></button><button type='button' class='check-tab' data-ct='buy'>待買清單 <span id='ctBuy'></span></button></div><section id='todoSection'><h4 class='psh'><span>To-do</span><small>出發前待辦（可打勾）</small></h4><ul class='todo-list' id='todoList'><li><label><input type='checkbox' data-todo='strawberry'><span>12/24 上午打給赤坡草莓園，問果量和營業時間（0923-177-769）</span></label></li><li><label><input type='checkbox' data-todo='hotel'><span>確認台中林酒店、承億文旅的訂房和兒童床</span></label></li><li><label><input type='checkbox' data-todo='dinner26b'><span>打給京站永春湯包，問 12/26 週六晚餐能不能訂位（05-281-3333）</span></label></li><li><label><input type='checkbox' data-todo='market'><span>查 12/25 耶誕異國美食市集今年的日期和地點</span></label></li><li><label><input type='checkbox' data-todo='bk27'><span>12/26 晚上看「嘉義公園火雞肉飯」粉專，確認隔天有開</span></label></li><li><label><input type='checkbox' data-todo='car'><span>車子加油、檢查胎壓，兒童座椅裝好</span></label></li><li><label><input type='checkbox' data-todo='cash'><span>領現金（欣欣水泥、部分老屋咖啡只收現金）</span></label></li><li><label><input type='checkbox' data-todo='map'><span>Google 地圖下載大湖、番路離線地圖</span></label></li></ul></section><section id='packSection' hidden></section><section id='buySection' hidden><h4 class='psh'><span>Shopping</span><small>待買清單（可打勾）</small></h4><ul class='todo-list' id='buyList'></ul><p class='ph'>還沒有項目，想買什麼告訴我就加上去</p></section></div></div>
+<div class='modal' id='pretripModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='pretripModalTitle'>行前須知</h3><p class='modal__subtitle' >PRE-TRIP NOTES · 2026</p><section class='ptsec'><h4><span>Holiday</span><small>三天連假</small></h4><ul><li>12/25（五）行憲紀念日放假，12/25–12/27 連休三天</li><li>國道容易塞的時段：12/24 傍晚南下、12/25 上午南下、12/27 下午北上</li><li>人氣店假日都要排隊，也可能臨時調整營業時間，去之前看一下店家 IG</li></ul></section><section class='ptsec'><h4><span>Closed Days</span><small>這幾間要注意公休</small></h4><ul><li>啞煎蔥油餅：週六休，所以排在 D2 下午</li><li>阿焜早點：週六、週日休，D4 早餐改吃嘉義公園火雞肉飯（週日 06:00–13:30）</li><li>スピード Supiido：每天 14:00 關門，排在 D4 早上</li><li>島上西西：週三到週五休，D3 週六有開</li><li>桃城三禾：週四、週五休，D3 週六有開</li></ul></section><section class='ptsec'><h4><span>With Kids</span><small>帶四歲女兒</small></h4><ul><li>HERMIT & Co.：2 樓不接待 12 歲以下，1 樓是高腳椅</li><li>放電的地方：板陶窯、中央廣場遊樂場、欣欣水泥、嘉義公園</li><li>採草莓、DIY 都會弄髒手，濕紙巾和備用衣服放車上</li></ul></section><section class='ptsec'><h4><span>Weather</span><small>天氣穿搭</small></h4><ul><li>嘉義 12 月下旬白天舒服、早晚涼，洋蔥式穿法最方便</li><li>大湖、番路在山腳，日落後降溫快，外套放車上</li><li>天氣預報每天打開單日頁就會更新</li></ul></section><section class='ptsec'><h4><span>Itinerary</span><small>行程總表</small></h4><ul><li>D1 12/24 四　14:00 接小孩 → 大湖採草莓 → 18:30 十二月晚餐（已訂位）→ 住台中</li><li>D2 12/25 五　08:00 出發 → 板陶窯 → 大林 → 嘉義市老街巷 → 啞煎 → 林聰明 → 住嘉義</li><li>D3 12/26 六　番路 → 島上西西 → 嘉義公園 → 京站湯包 → 住嘉義</li><li>D4 12/27 日　火雞肉飯 → Supiido → 09:15 回台北</li></ul></section><section class='ptsec'><h4><span>Hotels</span><small>飯店地址與電話</small></h4><ul class='hotel-ja'><li><span class='hotel-ja__d'>D1</span><b class='hotel-ja__n'>台中林酒店 The Lin Hotel</b><span class='hotel-ja__a'>台中市西屯區朝富路 99 號 · 04-2255-5555</span></li><li><span class='hotel-ja__d'>D2–D3</span><b class='hotel-ja__n'>承億文旅 桃城茶樣子</b><span class='hotel-ja__a'>嘉義市東區忠孝路 516 號</span></li></ul></section></div></div>
 <div class='modal' id='foodModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='foodModalTitle'>附近吃食</h3><p class='modal__subtitle' id='foodModalSubtitle'>NEARBY EATS</p><div id='foodModalList'></div></div></div>
 <div class='modal' id='tipModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='tipModalTitle'>小提示</h3><p class='modal__subtitle' >TIP</p><ol class='tip-steps' id='tipModalSteps'></ol></div></div>
 <div class='modal' id='mapModal' role='dialog' aria-modal='true'><div class='modal__backdrop' data-close></div><div class='modal__sheet'><div class='modal__handle'></div><button class='modal__close' data-close aria-label='關閉'>×</button><h3 class='modal__title' id='mapModalTitle'>地圖</h3><p class='modal__subtitle' >MAP</p><img class='modal__map-img' id='mapModalImg' src='' alt='地圖'></div></div>
@@ -735,12 +737,11 @@ const itineraryData = [
         ] },
       { type: "fixed", time: "17:30", place: "晚餐：林聰明沙鍋魚頭", mapLink: G("林聰明沙鍋魚頭 嘉義市中正路361號"), hours: "11:30–21:00（週二休）", transit: [{ mode: "walk", text: "從啞煎走路約 15 分" }], transitAlt: { label: "沒去啞煎時", from: "從中央廣場", transit: [{ mode: "walk", text: "走路約 5 分" }] }, note: "⚠ 連假一定要排隊，不要晚到。",
         near: true, foods: [
-          { group: "🍰 蘭井街一帶（走路約 13 分，18:00 關門，要晚餐前去）" },
+          { group: "🍰 蘭井街一帶 · 走路約 13 分 · 18:00 前去" },
           { name: "蘭苑", mapLink: G("蘭苑 嘉義市蘭井街427號"), info: "★4.5 · 週五 11:30–18:00（週一、二休）", lines: ["主打銅鑼燒，小朋友也好入口"] },
           { name: "22cake 二十二甜點", mapLink: G("22cake二十二甜點 嘉義"), info: "★4.9 · 週五 12:00–18:00 · 從蘭苑走路約 6 分", lines: ["生乳捲、冰橙美式", "臨時公休看 IG（@22cake.studio）"] },
           { name: "王家現打果汁", mapLink: G("王家現打果汁 嘉義市民族路766號"), info: "★4.2 · 在蘭苑和 22cake 中間", lines: ["番茄切盤沾薑汁糖粉、木瓜切盤", "⚠ Google 地圖沒寫營業時間，路過有開再吃"] },
-          { group: "🥢 林聰明排太久時的備案（在火車站後面，要開車）" },
-          { name: "京站永春湯包麵館", mapLink: G("京站永春湯包麵館2.0 嘉義"), info: "★4.5 · 週五 11:00–14:00、16:00–19:30（週日休）· 開車約 12 分", lines: ["現包現蒸的湯包，也有蟹黃、蝦子和香菜口味", "湯包很燙，給女兒吃先戳開放涼"] },
+          { group: "🥢 林聰明排太久時的備案 · 要開車" },
           { name: "水秀桂林酸辣米粉", mapLink: G("水秀桂林酸辣米粉 嘉義"), info: "★4.4 · 週五 11:00–20:00（週日休）· 開車約 10 分", lines: ["酸辣口味，女兒可能吃不了，點餐時先問有沒有不辣的"] }
         ] },
       { type: "fixed", time: "", place: "耶誕異國美食市集（optional）", routeSkip: true, level: "minor", mapLink: G("嘉義市立博物館"), note: "⚠ 還沒查到 2026 年的公告，出發前先確認。",
@@ -781,8 +782,8 @@ const itineraryData = [
       { type: "fixed", time: "14:30", place: "桃城三禾火雞肉飯", level: "minor", mapLink: G("桃城三禾火雞肉飯"), hours: "10:00–19:00（週四、五休）", area: "嘉義公園周邊", transit: [{ mode: "walk", text: "從公園走路約 6 分" }], note: "油蔥派火雞肉飯，當點心分一碗剛好。" },
       { type: "fixed", time: "15:15", place: "荏苒咖啡", level: "minor", mapLink: G("荏苒咖啡 嘉義"), hours: "09:00–17:00（週三、四休）", area: "嘉義公園周邊", note: "公園南側的老屋，肉桂捲和布丁最多人點。" },
       { type: "fixed", time: "16:30", place: "榕樹下阿婆粉條冰", level: "minor", mapLink: G("榕樹下阿婆粉條冰/正老牌北興榕樹下粉條冰"), hours: "09:00–18:00（週一休）", note: "離飯店近，回去的路上吃；18:00 關門。" },
-      { type: "fixed", time: "17:30", place: "晚餐：金元庭 老牌石頭火鍋", mapLink: G("金元庭 老牌石頭火鍋"), hours: "週六 11:00–13:30、17:00–22:00", transit: [{ mode: "walk", text: "從飯店走路約 9 分" }], note: "週六晚上建議先訂位：05-271-0139。" },
-      { type: "fixed", time: "", place: "嘉義市國際管樂節 · 戶外音樂會（optional）", routeSkip: true, level: "main", mapLink: G("嘉義市文化公園"), note: "免費，晚上 19:30、20:20 各一場；女兒累了隨時可以走。",
+      { type: "fixed", time: "17:30", place: "晚餐：京站永春湯包麵館 2.0", mapLink: G("京站永春湯包麵館2.0 嘉義"), hours: "週六 11:00–14:00、16:00–19:30（週日休）", transit: [{ mode: "car", text: "從粉條冰開車約 9 分" }], note: "⚠ 19:30 就關門，18:30 前到比較保險。現包現蒸，也有蟹黃、蝦子口味；湯包很燙，給女兒吃先戳開放涼。" },
+      { type: "fixed", time: "", place: "嘉義市國際管樂節 · 戶外音樂會（optional）", routeSkip: true, level: "main", mapLink: G("嘉義市文化公園"), transit: [{ mode: "car", text: "從京站開車約 9 分" }], note: "免費，晚上 19:30、20:20 各一場；女兒累了隨時可以走。",
         shows: [
           { group: "🎺 文化公園（市立博物館旁）" },
           { name: "19:30 師大附中管樂隊", mapLink: G("嘉義市文化公園"), info: "✅ 晚餐後剛好" },
@@ -815,7 +816,7 @@ const itineraryData = [
     schedule: [
       { type: "fixed", time: "07:30", place: "早餐：嘉義公園火雞肉飯", mapLink: G("嘉義公園火雞肉飯 忠孝路338號"), hours: "週日 06:00–13:30（週二休）", transit: [{ mode: "walk", text: "從飯店走路約 8 分" }], note: "雞肉絲飯、雞肉片飯，配虱目魚湯或味噌湯。店裡比較擠，早點到；前一晚先看粉專有沒有公休。",
         near: true, foodsLabel: "想改吃東市場", foodsHighlight: true, foods: [
-          { group: "🏮 東市場裡（從飯店開車約 6 分，到 Supiido 走路約 10 分）" },
+          { group: "🏮 東市場裡 · 從飯店開車約 6 分" },
           { name: "袁家筒仔米糕排骨酥", mapLink: G("袁家筒仔米糕排骨酥"), info: "★4.3 · 週日 06:00–13:00（週一、二休）", lines: ["筒仔米糕和排骨酥湯，女兒也好入口"] },
           { name: "王家祖傳本產牛雜湯", mapLink: G("王家祖傳本產牛雜湯 嘉義"), info: "★4.2 · 週日 06:00–13:00（週一休）", lines: ["百年老店，湯頭清甜", "不吃內臟可以點牛肉湯"] },
           { name: "阿富網絲肉捲", mapLink: G("阿富網絲肉捲 嘉義"), info: "★4.4 · 週日 06:00–12:00（週一休）", lines: ["現炸肉捲，常要排隊，可以先打電話訂：05-227-3095"] },
@@ -824,7 +825,7 @@ const itineraryData = [
           { group: "🥛 從東市場走路約 6 分" },
           { name: "南門包氏炭燒杏仁茶", mapLink: G("嘉義南門包氏炭燒杏仁茶"), info: "★4.3 · 週日 05:30–10:00（週一休）", lines: ["⚠ 10:00 就收，要喝就先去"] }
         ] },
-      { type: "fixed", time: "08:30", place: "スピード Supiido", level: "main", mapLink: G("スピード Supiido 嘉義"), hours: "08:00–14:00", note: "外帶為主，只有長椅和立飲區。大人喝桔美式，女兒可以點蜜香紅牛乳。" },
+      { type: "fixed", time: "08:30", place: "スピード Supiido", level: "main", mapLink: G("スピード Supiido 嘉義"), hours: "08:00–14:00", note: "外帶為主，只有長椅和立飲區；從東市場走路約 10 分。大人喝桔美式，女兒可以點蜜香紅牛乳。" },
       { type: "fixed", time: "09:15", place: "出發回台北", routeQ: "台北車站", level: "minor", note: "連假最後一天，下午北上最塞，早點走，順的話中午前後到台北。" },
       { type: "fixed", time: "12:00", place: "中餐：路上（待定）", note: "" },
       { type: "fixed", time: "", place: "晚餐：在家", note: "" }
@@ -1530,7 +1531,7 @@ function renderScheduleWithSections(list) {
 }
 
 /* ---------- 兩站之間的交通膠囊：模式圖示、「路線 ›」展開、彈性行程的替代走法 ---------- */
-const TRANSIT_ICON = { walk: "🚶", car: "🚕", mrt: "🚇", train: "🚃", bus: "🚌", pin: "📍" };
+const TRANSIT_ICON = { walk: "🚶", car: "🚗", mrt: "🚇", train: "🚃", bus: "🚌", pin: "📍" };
 function renderTransit(it) {
   if (typeof it.transit === "string") return it.transit ? `<div class="move"><div class="move-chips"><span class="move-chip">${escapeHTML(it.transit)}</span></div></div>` : "";
   if (!Array.isArray(it.transit) || !it.transit.length) return "";
@@ -1566,7 +1567,7 @@ function renderBtns(it, idx) {
   BTN_DEFS.forEach(([k, label, en]) => {
     if (!(it[k] && it[k].length)) return;
     const lab = k === "foods" ? "🍜 " + (it.foodsLabel || "附近吃食") : label;
-    b += `<button type="button" class="ib${k === "foods" && it.foodsHighlight ? " hl" : ""}" data-idx="${idx}" data-list="${k}" data-sub="${en}" data-title="${escapeHTML(name.replace(/^(早餐|中餐|午餐|晚餐)[：:]/, ""))} · ${escapeHTML(lab.replace(/^\S+\s/, ""))}">${escapeHTML(lab)}</button>`;
+    b += `<button type="button" class="ib${k === "foods" && it.foodsHighlight ? " hl" : ""}" data-idx="${idx}" data-list="${k}" data-sub="${en}" data-title="${escapeHTML(it.listTitle || name.replace(/^(早餐|中餐|午餐|晚餐)[：:]/, ""))} · ${escapeHTML(lab.replace(/^\S+\s/, ""))}">${escapeHTML(lab)}</button>`;
   });
   if (it.tip && it.tip.title && (it.tip.steps || []).length) b += `<button type="button" class="ib" data-idx="${idx}" data-tip="1">${escapeHTML(it.tip.icon || "📸")} ${escapeHTML(it.tip.title)}</button>`;
   const maps = Array.isArray(it.mapImages) ? it.mapImages : (it.mapImage ? [{ image: it.mapImage, title: it.mapImageTitle, label: it.mapImageLabel }] : []);
