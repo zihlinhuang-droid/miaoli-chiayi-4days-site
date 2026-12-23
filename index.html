@@ -628,6 +628,8 @@ html{background:#a3683a}.cover{background:#a3683a;box-shadow:0 6px 16px rgba(120
 .gondola.go{animation:lampon .55s ease-out}@keyframes lampon{0%{filter:brightness(.72) drop-shadow(0 0 0 rgba(255,214,120,0))}100%{filter:brightness(1) drop-shadow(0 0 8px rgba(255,214,120,.75))}}
 .gondola__win small{color:color-mix(in srgb,var(--c) 62%,#3a2010);font-size:8px;letter-spacing:.2px}.gondola__win b{color:color-mix(in srgb,var(--c) 58%,#3a2010);font-size:22px}.gondola__win i{color:#5e3c26}
 @media (prefers-reduced-motion:reduce){.gondola.go{animation:none}}
+/* 時間線上跟著捲動下移的標記：當天的代表圖案 */
+.rider{left:50.5px;width:28px;height:28px;background:var(--fl) center/contain no-repeat;opacity:1;z-index:4;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 2px 2px rgba(110,70,35,.35))}
 </style></head>
 <body data-view='home'><main class='app'>
 <section class='view home-view'>
@@ -1599,7 +1601,7 @@ function updateRider() {
   const tl = $("tl"), r = $("rider"); if (!tl || !r || document.body.dataset.view !== "day") return;
   const rect = tl.getBoundingClientRect();
   const y = Math.max(8, Math.min(rect.height - 8, innerHeight * .42 - rect.top));
-  r.style.transform = `translateY(${y}px) rotate(${Math.sin(y / 55) * 28}deg)`;
+  r.style.transform = `translateY(${y}px) rotate(${Math.sin(y / 55) * 9}deg)`;
   const trail = $("tlTrail"); if (trail) trail.style.height = Math.max(0, y - 4) + "px";
   let reading = null;
   tl.querySelectorAll(".it").forEach(it => { const t = it.getBoundingClientRect().top + 14 - rect.top; if (t <= y + 12) reading = it; });
